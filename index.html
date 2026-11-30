@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f1e4">
+  <meta name="description" content="Меню кофейни «Молния». Кофейная классика, авторский чай и десерты с витрины.">
+  <title>Молния — меню кофейни</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="menu.js" defer></script>
+</head>
+<body>
+  <div class="page" id="top">
+    <header class="masthead" aria-label="Кофейня «Молния»">
+      <div class="wordmark" aria-hidden="true">
+        <img src="assets/molniya-reference.png" alt="" width="320" height="180">
+      </div>
+      <p class="signature">Кофейня с завтраками <span>весь день</span></p>
+    </header>
+
+    <main id="menu">
+      <section class="hero" aria-labelledby="menu-title">
+        <div class="hero-copy">
+          <span class="bolt hero-bolt" aria-hidden="true"></span>
+          <h1 id="menu-title">Меню</h1>
+          <p>Напитки и десерты</p>
+        </div>
+        <img class="hero-photo" src="assets/coffee-and-cake.jpg" width="1280" height="853" alt="" fetchpriority="high">
+      </section>
+
+      <nav class="menu-nav" aria-label="Разделы меню">
+        <a href="#coffee" aria-current="location">Кофе</a>
+        <a href="#tea">Чай</a>
+        <a href="#drinks">Напитки</a>
+        <a href="#desserts">Десерты</a>
+      </nav>
+
+      <section class="menu-section" id="coffee" aria-labelledby="coffee-title">
+        <div class="section-head">
+          <h2 id="coffee-title">Кофе</h2>
+          <span class="section-note">Классика</span>
+        </div>
+
+        <div class="menu-card">
+          <div class="espresso">
+            <div>Эспрессо <span class="volume">40&nbsp;мл</span></div>
+            <span class="price">160&nbsp;₽</span>
+          </div>
+          <table>
+            <caption class="sr-only">Цены на кофе в рублях по объёму</caption>
+            <colgroup><col class="product-col"><col span="3"></colgroup>
+            <thead>
+              <tr><th scope="col"><span class="sr-only">Кофе</span></th><th scope="col">200&nbsp;мл</th><th scope="col">300&nbsp;мл</th><th scope="col">400&nbsp;мл</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Американо</th><td>190</td><td>220</td><td class="unavailable">—</td></tr>
+              <tr><th scope="row">Фильтр</th><td>230</td><td>260</td><td>290</td></tr>
+              <tr><th scope="row">Латте</th><td class="unavailable">—</td><td>270</td><td>320</td></tr>
+              <tr><th scope="row">Капучино</th><td>220</td><td>270</td><td>320</td></tr>
+              <tr><th scope="row">Флэт уайт</th><td>250</td><td>320</td><td class="unavailable">—</td></tr>
+              <tr><th scope="row">Раф</th><td class="unavailable">—</td><td>330</td><td>360</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="menu-section tea-section" id="tea" aria-labelledby="tea-title">
+        <div class="section-head">
+          <h2 id="tea-title">Чай</h2>
+          <span class="section-note">400&nbsp;мл</span>
+        </div>
+        <div class="tea-cards">
+          <div class="menu-card">
+            <h3 class="card-title">Авторский</h3>
+            <dl class="price-list">
+              <div><dt>Облепиха — апельсин</dt><dd>350&nbsp;₽</dd></div>
+              <div><dt>Малина — грейпфрут</dt><dd>350&nbsp;₽</dd></div>
+              <div><dt>Брусника — мята</dt><dd>350&nbsp;₽</dd></div>
+              <div><dt>Лимон — имбирь</dt><dd>350&nbsp;₽</dd></div>
+              <div><dt>Манго — имбирь — лайм <small>На зелёном чае</small></dt><dd>350&nbsp;₽</dd></div>
+            </dl>
+          </div>
+          <div class="menu-card">
+            <h3 class="card-title">Классика</h3>
+            <dl class="price-list">
+              <div><dt>Чёрный, зелёный или травяной</dt><dd>170&nbsp;₽</dd></div>
+              <div><dt>Ройбуш</dt><dd>190&nbsp;₽</dd></div>
+              <div><dt>Иван-чай</dt><dd>190&nbsp;₽</dd></div>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      <section class="menu-section drinks-section" id="drinks" aria-labelledby="drinks-title">
+        <div class="section-head">
+          <h2 id="drinks-title">Другие напитки</h2>
+        </div>
+        <div class="menu-card">
+          <dl class="price-list">
+            <div><dt>Грейпфрутовый</dt><dd>300&nbsp;₽</dd></div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="menu-section dessert-section" id="desserts" aria-labelledby="desserts-title">
+        <div class="section-head">
+          <h2 id="desserts-title">Десерты</h2>
+          <span class="section-note">С витрины</span>
+        </div>
+        <ul class="dessert-grid" role="list">
+          <li class="dessert-card">
+            <div class="dessert-photo" style="--x:155; --y:284; --crop-width:217">
+              <img src="assets/desserts-lower-shelf.jpg" alt="" width="1599" height="899" loading="lazy" decoding="async">
+            </div>
+            <div class="dessert-details">
+              <h3>Карамельный чизкейк</h3>
+              <span class="price">260&nbsp;₽</span>
+            </div>
+          </li>
+          <li class="dessert-card">
+            <div class="dessert-photo" style="--x:477; --y:300; --crop-width:169">
+              <img src="assets/desserts-lower-shelf.jpg" alt="" width="1599" height="899" loading="lazy" decoding="async">
+            </div>
+            <div class="dessert-details">
+              <h3>Чизкейк с малиной</h3>
+              <span class="price">290&nbsp;₽</span>
+            </div>
+          </li>
+          <li class="dessert-card">
+            <div class="dessert-photo" style="--x:757; --y:207; --crop-width:216">
+              <img src="assets/desserts-lower-shelf.jpg" alt="" width="1599" height="899" loading="lazy" decoding="async">
+            </div>
+            <div class="dessert-details">
+              <h3>«Фисташка с малиной»</h3>
+              <span class="price">330&nbsp;₽</span>
+            </div>
+          </li>
+          <li class="dessert-card">
+            <div class="dessert-photo" style="--x:1142; --y:323; --crop-width:196">
+              <img src="assets/desserts-lower-shelf.jpg" alt="" width="1599" height="899" loading="lazy" decoding="async">
+            </div>
+            <div class="dessert-details">
+              <h3>Торт «Руслан»</h3>
+              <span class="price">280&nbsp;₽</span>
+            </div>
+          </li>
+          <li class="dessert-card">
+            <div class="dessert-photo" style="--x:215; --y:344; --crop-width:159">
+              <img src="assets/desserts-upper-shelf.jpg" alt="" width="1599" height="899" loading="lazy" decoding="async">
+            </div>
+            <div class="dessert-details">
+              <h3>Торт «Чёрный лес»</h3>
+              <span class="price">290&nbsp;₽</span>
+            </div>
+          </li>
+          <li class="dessert-card">
+            <div class="dessert-photo" style="--x:414; --y:333; --crop-width:190">
+              <img src="assets/desserts-upper-shelf.jpg" alt="" width="1599" height="899" loading="lazy" decoding="async">
+            </div>
+            <div class="dessert-details">
+              <h3>Чизкейк-брауни с карамелью</h3>
+              <span class="price">280&nbsp;₽</span>
+            </div>
+          </li>
+          <li class="dessert-card">
+            <div class="dessert-photo" style="--x:745; --y:406; --crop-width:212">
+              <img src="assets/desserts-upper-shelf.jpg" alt="" width="1599" height="899" loading="lazy" decoding="async">
+            </div>
+            <div class="dessert-details">
+              <h3>Чизкейк «Нью-Йорк»</h3>
+              <span class="price">220&nbsp;₽</span>
+            </div>
+          </li>
+          <li class="dessert-card">
+            <div class="dessert-photo" style="--x:1182; --y:342; --crop-width:188">
+              <img src="assets/desserts-upper-shelf.jpg" alt="" width="1599" height="899" loading="lazy" decoding="async">
+            </div>
+            <div class="dessert-details">
+              <h3>Пирожное «Картошка»</h3>
+              <span class="price">170&nbsp;₽</span>
+            </div>
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>
+      <span class="bolt" aria-hidden="true"></span>
+      <a href="#top">В начало меню</a>
+    </footer>
+  </div>
+</body>
+</html>
